@@ -1,0 +1,51 @@
+body{
+  display: flex;
+  justify-content: center;
+  font-weight: 800;
+  font-size: larger;
+}
+.App{
+  margin-top: 50px;
+  height: 480px;
+  width: 800px;
+  background-color:rgb(124, 165, 165);
+  color: white;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+}
+h2{
+  text-align: center;
+}
+input{
+ margin: 20px;
+ height: 30px;
+ width: 350px;
+ border-radius: 20px;
+ border: 2px solid black;
+}
+.submit{
+  background-color: rgb(112, 112, 203);
+  color: white;
+}
+.buttonDiv{
+  margin-top: 50px;
+  margin-left: 85px;
+  
+}
+.buttonDiv button{
+  height: 40px;
+  width: 150px;
+  border-radius: 20px;
+  border: 2px solid black;
+  font-weight: 500;
+}
+.btn{
+ font-size:15px;
+}
+h3{
+  margin-top: 50px;
+}
+.center{
+  margin-left: 150px;
+}
