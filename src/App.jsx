@@ -11,12 +11,14 @@ function App() {
     if (weight == 0 || height == 0) {
       alert("Please enter a valid height and weight");
     } else {
-      let bmi = weight/(height*height);
+      let bmi = weight / (height * height);
       setBmi(bmi.toFixed(1));
-      if (bmi < 25) {
+      if (bmi < 18.5) {
         setMessage("You are under weight");
-      } else if (bmi >= 25 && bmi <= 30) {
-        setMessage("You are healthy weight person");
+      } else if (bmi >= 18.5 && bmi <= 24.9) {
+        setMessage("You are normal weight person");
+      } else if (bmi > 24.9 && bmi <= 29.9) {
+        setMessage("Your are over weight");
       } else {
         setMessage("You are overweight");
       }
@@ -37,7 +39,6 @@ function App() {
             <input
               type="text"
               placeholder="Enter Weight Value"
-             
               onChange={(e) => setWeight(e.target.value)}
             />
           </div>
@@ -46,16 +47,15 @@ function App() {
             <input
               type="text"
               placeholder="Enter Height Value"
-             
               onChange={(e) => setHeight(e.target.value)}
             />
           </div>
           <div className="buttonDiv">
-            <button  className="btn submit" type="submit">
+            <button className="btn submit" type="submit">
               Submit
             </button>
-            &nbsp;  &nbsp;  &nbsp;  &nbsp;
-            <button className="btn btn-outline" onClick={reload} >
+            &nbsp; &nbsp; &nbsp; &nbsp;
+            <button className="btn btn-outline" onClick={reload}>
               Reload
             </button>
           </div>
